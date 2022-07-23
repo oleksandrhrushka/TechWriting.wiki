@@ -1,5 +1,13 @@
-# Welcome to the Jungle!
-## Sub-title
+# Table of Contents
+1. [Description](#Description)
+2. [New installation](#New-installation)
+3. [Password update](#Password-update)
+4. [Record playback](#Record-playback)
+5. [Hilook on PC](#Hilook-on-PC)
+
+
+# Description
+## Introductory part
 Here is my documentation.
 
 
@@ -7,4 +15,33 @@ Here is my documentation.
 --- | --- | ---  
 | text 1 | text 2 | text 3 |
 
-![image](https://github.com/oleksandrhrushka/TechWriting/blob/main/hilook%20logo.png)
+![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/hilook%20logo.png)
+
+[oleksandr.hrushka@gmail.com](mailto:oleksandr.hrushka@gmail.com)
+
+# New installation
+## This section describes how to install and set up webcams on your mobile device
+Here will be the text
+Here will be the text
+Here will be the text
+
+# Password update
+## This section describes how to update your password
+Here will be the text
+Here will be the text
+Here will be the text
+
+# Record playback
+## This section describes how to playback webcam videos
+Here will be the text
+Here will be the text
+Here will be the text
+
+#Hilook on PC
+<div align="left">
+      <a href="https://youtu.be/GtSZcHezqzg">
+         <img src="https://img.youtube.com/vi/GtSZcHezqzg/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+
