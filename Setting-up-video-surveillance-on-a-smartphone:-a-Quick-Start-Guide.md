@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Concepts: What are the benefits of video surveillance?](#Concept:_What_are_the_benefits_of_video_surveillance?)
+1. [Concepts](#Concepts)
 2. [New installation](#New-installation)
 3. [Password update](#Password-update)
 4. [Record playback](#Record-playback)
