@@ -1,16 +1,39 @@
-# Concepts
+# Concept
 ## What are the benefits of video surveillance?
 Video surveillance is commonly used for remote video monitoring. It helps to protect against theft, burglaries, and dishonest employees. It is also used to protect the perimeter of the property or the perimeter of buildings, and to monitor day-to-day operations.
 
 
 # Prerequisites
-In order to set up video surveillance on a smartphone, you have to receive a username and a password from the service provider and install a video management app.
+In order to set up video surveillance on a smartphone, you have to:
+* ensure a reliable Internet connection
+* request a username and a password from the service provider
+* install and set up a video management app
 
-# Tasks 
-## App installation
+# App installation
 There are many video management applications available for use. 
 For a quick start, we will use HiLookVision due to its fast and easy setup.
-![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/hilook%20logo.png)
+## Steps:
+1. Open the application store platform on your smartphone (Google Play Market for Android devices, AppStore for iOS devices), find, download, and install **HiLookVision** app.
+![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/HiLookVision-App-Download.jpg)
+2. Open the installed app, grant all the permissions, tap **Select Country or Region**, and select **Ukraine**.
+Then select **Visitor Mode**, and tap + sign in the upper right corner.
+
+IMAGE
+
+3. Select **Manual Adding** from the drop-down list. Tap **Adding Type** and select **IP/Domain**. 
+
+IMAGE
+
+4. Enter the following data:
+
+| Address: | User Name: | Device Password: |
+--- | --- | ---
+| 95.47.56.148 | _User Name supplied by the service provider_ | _Device Password supplied by the service provider_ |
+
+**Important:** other parameters must remain unchanged!
+
+5.
+
 
 
 ## Password update
@@ -25,11 +48,8 @@ Here will be the text
 Here will be the text
 Here will be the text
 
-| column 1 | column 2 | column 3 |
---- | --- | ---  
-| text 1 | text 2 | text 3 |
 
-![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/hilook%20logo.png)
+
 
 
 
