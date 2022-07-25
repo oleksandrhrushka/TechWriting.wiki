@@ -15,12 +15,12 @@ For a quick start, we will use HiLookVision due to its fast and easy setup.
 ## Steps:
 1. Open the application store platform on your smartphone (Google Play Market for Android devices, AppStore for iOS devices), find, download, and install **HiLookVision** app.
 
-![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_11.jpg)
+![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_01.jpg)
 
 2. Open the installed app, grant all the permissions, tap **Select Country or Region**, and select **Ukraine**.
 Then select **Visitor Mode**, and tap + sign in the upper right corner.
 
-![Tap + sign](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_12.jpg)
+![Tap + sign](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_02.jpg)
 
 3. Select **Manual Adding** from the drop-down list. Tap **Adding Type** and select **IP/Domain**. 
 
@@ -34,11 +34,11 @@ Then select **Visitor Mode**, and tap + sign in the upper right corner.
 
 5. Tap the **Save** icon to save the entered parameters.
 
-IMAGE 13
+![Saving changes](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_03.jpg)
 
 6. Tap **Start Live View**
 
-IMAGE 14
+![Start Live View](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_04.jpg)
 
 
 # Result
