@@ -1,14 +1,14 @@
 # Table of Contents
-1. [Concept: What are the benefits of video surveillance?](#Concept:_What_are_the_benefits_of_video_surveillance?)
+1. [Concepts: What are the benefits of video surveillance?](#Concept:_What_are_the_benefits_of_video_surveillance?)
 2. [New installation](#New-installation)
 3. [Password update](#Password-update)
 4. [Record playback](#Record-playback)
 5. [Hilook on PC](#Hilook-on-PC)
 
 
-# Concept: What are the benefits of video surveillance?
-## Introductory part
-Here is my documentation.
+# Concepts
+## What are the benefits of video surveillance?
+Video surveillance is commonly used for remote video monitoring. It helps to protect against theft, burglaries, and dishonest employees. It is also used to protect the perimeter of the property or the perimeter of buildings, and to monitor day-to-day operations.
 
 
 | column 1 | column 2 | column 3 |
