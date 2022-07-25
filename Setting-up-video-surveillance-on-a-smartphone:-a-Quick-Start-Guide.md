@@ -46,15 +46,22 @@ _Important: other parameters must remain unchanged!_
 ![Start Live View](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_04.jpg)
 
 
+# Record playback
+### Steps:
+1. Select the required camera on the list
+
+IMAGE 05
+
+2. Tap a three-dotted icon in the upper right corner
+
+IMAGE 06
+
+3. Tap **Playback**
+
+IMAGE 07
 
 
 # Password update
-### Steps:
-1. Here will be the text
-2. Here will be the text
-3. Here will be the text
-
-# Record playback
 ### Steps:
 1. Here will be the text
 2. Here will be the text
@@ -64,7 +71,7 @@ _Important: other parameters must remain unchanged!_
 # Result
 Now you can enjoy watching videos from the surveillance cameras on your mobile device
 
-![Result](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_05.jpg)
+![Result](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_result.jpg)
 
 
 
