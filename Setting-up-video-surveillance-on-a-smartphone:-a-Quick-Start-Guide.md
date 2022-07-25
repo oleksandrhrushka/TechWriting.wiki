@@ -24,8 +24,6 @@ Then select **Visitor Mode**, and tap + sign in the upper right corner.
 
 3. Select **Manual Adding** from the drop-down list. Tap **Adding Type** and select **IP/Domain**. 
 
-![Username and password](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_13.jpg)
-
 4. Enter the following data:
 
 | Address: | User Name: | Device Password: |
@@ -34,7 +32,22 @@ Then select **Visitor Mode**, and tap + sign in the upper right corner.
 
 **Important:** other parameters must remain unchanged!
 
-5.
+5. Tap the **Save** icon to save the entered parameters.
+
+IMAGE 13
+
+6. Tap **Start Live View**
+
+IMAGE 14
+
+
+# Result
+
+The result is as follows
+
+IMAGE 15
+
+
 
 
 
