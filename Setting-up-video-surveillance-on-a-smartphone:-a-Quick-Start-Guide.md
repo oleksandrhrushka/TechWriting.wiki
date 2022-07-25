@@ -81,7 +81,9 @@ Now you can enjoy watching videos from the surveillance cameras on your mobile d
 
 ![Settings](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_08.jpg)
 
+4. Enter the updated User Name and Password, and tap **Save** icon
 
+![Saving changes](https://github.com/oleksandrhrushka/TechWriting/blob/main/image_03.jpg)
 
 
 Need additional help? Contact [oleksandr.hrushka@gmail.com](mailto:oleksandr.hrushka@gmail.com)
