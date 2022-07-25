@@ -1,12 +1,12 @@
 # Table of Contents
-1. [Description](#Description)
+1. [Concept: What are the benefits of video surveillance?](#Concept:_What_are_the_benefits_of_video_surveillance?)
 2. [New installation](#New-installation)
 3. [Password update](#Password-update)
 4. [Record playback](#Record-playback)
 5. [Hilook on PC](#Hilook-on-PC)
 
 
-# Description
+# Concept: What are the benefits of video surveillance?
 ## Introductory part
 Here is my documentation.
 
