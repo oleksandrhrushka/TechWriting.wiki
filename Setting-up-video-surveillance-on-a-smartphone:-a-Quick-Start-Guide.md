@@ -4,12 +4,13 @@ Video surveillance is commonly used for remote video monitoring. It helps to pro
 
 
 # Prerequisites
-In order to set up video surveillance on a smartphone, you have to receive a username and a password from your services provider, and install a video management app.
+In order to set up video surveillance on a smartphone, you have to receive a username and a password from the service provider and install a video management app.
 
 # Tasks 
 ## App installation
 There are many video management applications available for use. 
 For a quick start, we will use HiLookVision due to its fast and easy setup.
+![Hilook logo](https://github.com/oleksandrhrushka/TechWriting/blob/main/hilook%20logo.png)
 
 
 ## Password update
